@@ -1,0 +1,18 @@
+{
+  "name": "rules-engine",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest run --passWithNoTests"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "eslint": "^10.17.0",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
